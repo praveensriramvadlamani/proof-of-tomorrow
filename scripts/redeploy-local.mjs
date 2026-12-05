@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {JsonRpcProvider,ContractFactory} from 'ethers';
+import {compile} from './compile.mjs';
+const p=new JsonRpcProvider('http://127.0.0.1:8545');p.pollingInterval=250;
+if((await p.getNetwork()).chainId!==1337n)throw Error('Expected local chain 1337');
+const a=compile();const c=await new ContractFactory(a.abi,a.evm.bytecode.object,await p.getSigner()).deploy();await c.waitForDeployment();
+let env=fs.existsSync('.env.local')?fs.readFileSync('.env.local','utf8'):'';
+env=env.split('\n').filter(l=>!/^VITE_(PROMISE_ADDRESS|PROMISE_CHAIN_ID|CONTRACT_ADDRESS|CHAIN_ID)=/.test(l)).join('\n');
+fs.writeFileSync('.env.local',env+'\nVITE_CONTRACT_ADDRESS='+await c.getAddress()+'\nVITE_CHAIN_ID=1337\n');
+console.log('TimeCapsule deployed on local chain:',await c.getAddress());

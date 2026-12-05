@@ -1,0 +1,9 @@
+Overview
+Build something cool to show your mastery of Solidity. Be as creative as possible. You will be presenting your projects to each other.
+
+Requirements
+At least 100 lines of Solidity, with your smart contract submitted.
+A 200-word writeup of what you built.
+A nice frontend with RainbowKit / ethers.js integration.
+A presentation of your project to the class.
+

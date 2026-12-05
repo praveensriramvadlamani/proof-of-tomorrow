@@ -1,0 +1,25 @@
+{
+  "name": "proof-of-tomorrow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "compile": "node scripts/compile.mjs",
+    "test": "node --test test/*.test.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "chain:local": "node scripts/local-chain.mjs",
+    "fund:local": "node scripts/fund-local.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "solc": "0.8.30",
+    "ganache": "^7.9.2"
+  }
+}

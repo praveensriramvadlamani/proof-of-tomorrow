@@ -1,0 +1,9 @@
+{
+  "chainId": 11155111,
+  "contract": "0x526fadD37b794fFec4c410307E6F5D337d6385c2",
+  "wallet": "0x1aE1D20F4Ea940B7831a9845B8c8b882483B82a0",
+  "deployment": "0xa7e49f45db3d5036c1afcfccaccdb3843ba214ea4aea861819d9d5173b96eb70",
+  "create": "0xa36eaf45b590f3fdc1f334f19dbff52868f4be8342a696228ab52f23c0e58542",
+  "reveal": "0x1558aa260554ba9a48583093aca02c31b054046ee3ec3d7738c2f3510f9390a8",
+  "claimed": true
+}
